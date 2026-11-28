@@ -133,8 +133,3 @@ cd ..\frontend
 npm run typecheck
 npm run build
 ```
-## Acknowledgements
-
-HireLens AI is an enhanced and extensively modified version of the original [AI Resume Analyzer](https://github.com/AnkitBarmola/ai-resume-analyzer), developed with permission from the original developer.
-
-This version includes substantial enhancements to the user interface, authentication, AI-powered resume analysis, job description matching, resume improvement workflows, and overall user experience.
