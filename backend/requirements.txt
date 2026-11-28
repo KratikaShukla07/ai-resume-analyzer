@@ -1,0 +1,10 @@
+django
+djangorestframework
+djangorestframework-simplejwt
+django-cors-headers
+python-dotenv
+Pillow
+PyMuPDF
+groq
+google-auth
+requests
